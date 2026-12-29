@@ -327,7 +327,7 @@ TypeScript 增加了一个新的三斜线指令（`/// <reference lib="name" />`
 
 内置的*lib*文件的引用和*tsconfig.json*里的编译器选项`"lib"`相同（例如，使用`lib="es2015"`而不是`lib="lib.es2015.d.ts"`等）。
 
-当你写的声明文件依赖于内置类型时，例如 DOM APIs 或内置的 JS 运行时构造函数如`Symbol`或`Iterable`，推荐使用三斜线引用指令。之前，这个`.d.ts`文件不得不添加重覆的类型声明。
+当你写的声明文件依赖于内置类型时，例如 DOM APIs 或内置的 JS 运行时构造函数如`Symbol`或`Iterable`，推荐使用三斜线引用指令。之前，这个`.d.ts`文件不得不添加重复的类型声明。
 
 ### 例子
 

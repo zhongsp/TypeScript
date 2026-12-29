@@ -110,7 +110,7 @@ function barPercentage(foo?: { bar: number }) {
 
 [Playground](http://www.typescriptlang.org/play/#example/nullish-coalescing)
 
-_空值合并运算符_ 是另一个即将到来的 ECMAScript 特性（与可选链一起），我们的团队也参与了 TC39 的的讨论工作。
+_空值合并运算符_ 是另一个即将到来的 ECMAScript 特性（与可选链一起），我们的团队也参与了 TC39 的讨论工作。
 
 你可以考虑使用 `??` 运算符来实现：当字段是 `null` 或 `undefined` 时，“回退”到默认值。
 比如我们可以这样写代码：

@@ -102,7 +102,7 @@ declare let target: T;
 target = source;
 ```
 
-这是因为 `S` 无法被分配给 `{ done: false, value: number }` 或者 `{ done: true, value: number }`。 为啥？ 因为属性 `done` 在 `S` 不够具体——他是 `boolean`。而 `T` 的的每个成员有一个明确的为 `true` 或者 `false` 属性 `done`。
+这是因为 `S` 无法被分配给 `{ done: false, value: number }` 或者 `{ done: true, value: number }`。 为啥？ 因为属性 `done` 在 `S` 不够具体——他是 `boolean`。而 `T` 的每个成员有一个明确的为 `true` 或者 `false` 属性 `done`。
 
 这就是我们单独检查每个成员的意义：TypeScript 不只是将每个属性合并在一起，看看是否可以赋予 `S` 。
 

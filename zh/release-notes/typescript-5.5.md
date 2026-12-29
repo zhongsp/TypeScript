@@ -227,7 +227,7 @@ function doSomething(myValue) {
 }
 ```
 
-如果你想在多处重用该类型，你可以使用 `typedef` 来减少重覆。
+如果你想在多处重用该类型，你可以使用 `typedef` 来减少重复。
 
 ```ts
 /**
@@ -242,7 +242,7 @@ function doSomething(myValue) {
 }
 ```
 
-对于本地使用 `SomeType` 的情况是没问题的，但是出现了很多重覆的导入并显得啰嗦。
+对于本地使用 `SomeType` 的情况是没问题的，但是出现了很多重复的导入并显得啰嗦。
 
 因此，TypeScript 现在支持了新的 `@import` 注释标签，它与 ECMAScript 导入语句有相同的语法。
 
