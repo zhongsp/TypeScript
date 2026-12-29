@@ -100,7 +100,7 @@ if (true) {
 }
 ```
 
-## `TemplateStringsArray`现是是不可变的
+## `TemplateStringsArray`现是不可变的
 
 ES2015 模版字符串总是将它们的标签以不可变的类数组对象进行传递，这个对象带有一个`raw`属性（同样是不可变的）。 TypeScript 把这个对象命名为`TemplateStringsArray`。
 

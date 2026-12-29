@@ -90,7 +90,7 @@ x.next(); // 第一次调用 `next` 总是被忽略
 x.next(42); // 错啦！'number' 和 'string' 不匹配
 ```
 
-如果你更喜欢显示的，你还可以使用显示的返回类型强制申明从生成表达式返回的、生成的和计算的的值的类型。下面，`next()` 只能被 `booleans` 值调用，并且根据 `done` 的值，`value` 可以是 `string` 或者 `number`。
+如果你更喜欢显式的，你还可以使用显式的返回类型强制声明从生成表达式返回的、生成的和计算的值的类型。下面，`next()` 只能被 `booleans` 值调用，并且根据 `done` 的值，`value` 可以是 `string` 或者 `number`。
 
 ```typescript
 /**
